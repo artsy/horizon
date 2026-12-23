@@ -1,3 +1,10 @@
+GIT
+  remote: https://github.com/artsy/console_justification.git
+  revision: 448417c63ba7d6f10687ba48d4772a01d9f53d6a
+  branch: main
+  specs:
+    console_justification (0.1.0)
+
 GEM
   remote: https://rubygems.org/
   specs:
@@ -370,6 +377,7 @@ DEPENDENCIES
   byebug
   capybara
   coffee-rails
+  console_justification!
   dogstatsd-ruby
   fugit
   jbuilder (~> 2.5)

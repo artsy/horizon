@@ -43,6 +43,8 @@ gem "activeadmin" # manage models
 gem "active_admin_datetimepicker"
 gem "acts_as_list" # order Project#stages
 gem "lograge"
+# Prompts for and logs a justification when a production Rails console starts.
+gem "console_justification", git: "https://github.com/artsy/console_justification.git", branch: "main"
 gem "octokit", "~> 4.0" # talk to github api
 gem "redis" # actioncable adapter
 gem "releasecop", ">= 0.0.17" # compare release stages
